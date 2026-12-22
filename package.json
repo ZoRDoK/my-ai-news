@@ -1,0 +1,49 @@
+{
+  "name": "agent-news-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:web": "vite --host 127.0.0.1",
+    "dev:api": "tsx watch src/server/index.ts",
+    "dev:worker": "tsx watch src/worker/index.ts",
+    "dev": "concurrently -n api,worker,web -c blue,magenta,green \"npm:dev:api\" \"npm:dev:worker\" \"npm:dev:web\"",
+    "start:api": "tsx src/server/index.ts",
+    "start:worker": "tsx src/worker/index.ts",
+    "start": "concurrently --kill-others -n api,worker -c blue,magenta \"npm:start:api\" \"npm:start:worker\"",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:sync-sources": "tsx src/db/syncSources.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test --config e2e/playwright.isolated.config.mjs",
+    "test:e2e:isolated": "playwright test --config e2e/playwright.isolated.config.mjs"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.19.6",
+    "cheerio": "^1.1.2",
+    "drizzle-orm": "^0.45.1",
+    "fast-xml-parser": "^5.3.3",
+    "hono": "^4.10.7",
+    "pg": "^8.16.3",
+    "pino": "^10.4.0",
+    "solid-js": "^1.9.10"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^24.10.1",
+    "@types/pg": "^8.15.6",
+    "autoprefixer": "^10.4.22",
+    "concurrently": "^9.2.1",
+    "drizzle-kit": "^0.31.10",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.18",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.4",
+    "vite-plugin-solid": "^2.11.8",
+    "vitest": "^4.1.7"
+  }
+}

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed>
+  <entry>
+    <id>t3_abc</id>
+    <title>Тема треда</title>
+    <link href="https://example.invalid/r/test/comments/abc/thread/" />
+    <content type="html">&lt;div class="md"&gt;Текст поста&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>t1_first</id>
+    <content type="html">&lt;div class="md"&gt;Первое мнение: сбой подтверждается.&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>t1_deleted</id>
+    <content type="html">&lt;div class="md"&gt;[deleted]&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>t1_second</id>
+    <content type="html">&lt;div class="md"&gt;Второе мнение: есть обходной путь.&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>t1_removed</id>
+    <content type="html">&lt;div class="md"&gt;[removed]&lt;/div&gt;</content>
+  </entry>
+</feed>

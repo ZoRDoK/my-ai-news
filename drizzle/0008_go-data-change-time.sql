@@ -1,0 +1,1 @@
+ALTER TABLE "opencode_go_models" ADD COLUMN "data_changed_at" timestamp with time zone;

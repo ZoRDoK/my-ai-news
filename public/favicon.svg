@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" fill="#f8f9ff"/>
+  <!-- буквица: рамка справа и снизу -->
+  <path d="M 32 0 L 32 32 L 0 32" fill="none" stroke="#2563eb" stroke-width="3.5"/>
+  <path d="M 30.5 1.5 L 30.5 30.5 L 1.5 30.5" fill="none" stroke="#93c5fd" stroke-width="1.5"/>
+  <!-- буквы AI -->
+  <text x="16" y="23" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="900" fill="#1e40af" text-anchor="middle" letter-spacing="1.5">AI</text>
+</svg>

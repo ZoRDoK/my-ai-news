@@ -1,0 +1,1 @@
+ALTER TYPE "public"."proxy_status" ADD VALUE 'alive_blocked';

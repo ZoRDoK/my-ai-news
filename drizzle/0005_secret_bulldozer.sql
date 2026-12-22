@@ -1,0 +1,1 @@
+ALTER TABLE "source_configs" ADD COLUMN "refresh_interval_overridden" boolean DEFAULT false NOT NULL;
